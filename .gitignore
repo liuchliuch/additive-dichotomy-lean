@@ -1,0 +1,35 @@
+# Lean and Lake
+.lake/
+.cache/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.ir.sig
+*.ltar
+*.trace
+
+# Paper build products
+.texpadtmp/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+Paper/*.pdf
+!Paper/additive-dichotomy.pdf
+
+# Editor and platform files
+.DS_Store
+._*
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+*~

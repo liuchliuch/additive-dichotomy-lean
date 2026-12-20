@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this Lean formalization."
+type: software
+title: "A Dichotomy for Additive Estimation of Quantum Circuit Probabilities — Lean formalization"
+authors:
+  - family-names: Liu
+    given-names: Chenghua
+  - family-names: Meng
+    given-names: Boning
+license: Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "A Dichotomy for Additive Estimation of Quantum Circuit Probabilities"
+  authors:
+    - family-names: Liu
+      given-names: Chenghua
+    - family-names: Meng
+      given-names: Boning
+  year: 2026

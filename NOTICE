@@ -1,0 +1,12 @@
+A Dichotomy for Additive Estimation of Quantum Circuit Probabilities
+Lean formalization by Chenghua Liu and Boning Meng
+
+Copyright 2026 Chenghua Liu and Boning Meng
+
+The Apache License, Version 2.0 applies to the original code in this
+repository. The manuscript and its LaTeX source in Paper/ are excluded
+from this license.
+
+This distribution includes proof fragments adapted from Axiom Math's
+Classification of Finite Simple Groups in Lean under the Apache License,
+Version 2.0. See THIRD_PARTY.md for the source files and revisions.
